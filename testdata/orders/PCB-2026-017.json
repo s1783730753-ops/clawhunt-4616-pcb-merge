@@ -1,0 +1,181 @@
+{
+  "order_id": "PCB-2026-017",
+  "entries": [
+    {
+      "quote": "表面镀层：电镀硬金",
+      "source": {
+        "file": "drawing.pdf",
+        "page": 1,
+        "location": "technical notes"
+      },
+      "status": "confirmed",
+      "type": "text",
+      "content": "表面镀层：电镀硬金"
+    },
+    {
+      "quote": "Surface plating: hard gold",
+      "source": {
+        "file": "spec.pdf",
+        "page": 2,
+        "location": "title block"
+      },
+      "status": "confirmed",
+      "type": "text",
+      "content": "Surface plating: hard gold"
+    },
+    {
+      "quote": "电测：飞针",
+      "source": {
+        "file": "spec.pdf",
+        "page": 2,
+        "location": "title block"
+      },
+      "status": "confirmed",
+      "type": "text",
+      "content": "电测：飞针"
+    },
+    {
+      "quote": "Electrical test: flying probe",
+      "source": {
+        "file": "email.eml",
+        "paragraph": 3,
+        "location": "email body"
+      },
+      "status": "confirmed",
+      "type": "text",
+      "content": "Electrical test: flying probe"
+    },
+    {
+      "quote": "层数：6 层",
+      "source": {
+        "file": "email.eml",
+        "paragraph": 3,
+        "location": "email body"
+      },
+      "status": "confirmed",
+      "type": "text",
+      "content": "层数：6 层"
+    },
+    {
+      "quote": "Layers: 6",
+      "source": {
+        "file": "notes.txt",
+        "line": 4,
+        "location": "engineering notes"
+      },
+      "status": "confirmed",
+      "type": "text",
+      "content": "Layers: 6"
+    },
+    {
+      "quote": "板厚：1.6 mm",
+      "source": {
+        "file": "notes.txt",
+        "line": 4,
+        "location": "engineering notes"
+      },
+      "status": "confirmed",
+      "type": "text",
+      "content": "板厚：1.6 mm"
+    },
+    {
+      "quote": "Board thickness: 63 mil",
+      "source": {
+        "file": "drawing.pdf",
+        "page": 1,
+        "location": "technical notes"
+      },
+      "status": "confirmed",
+      "type": "text",
+      "content": "Board thickness: 63 mil"
+    },
+    {
+      "quote": "铜厚：35 µm",
+      "source": {
+        "file": "drawing.pdf",
+        "page": 1,
+        "location": "technical notes"
+      },
+      "status": "confirmed",
+      "type": "text",
+      "content": "铜厚：35 µm"
+    },
+    {
+      "quote": "Copper thickness: 1 oz",
+      "source": {
+        "file": "spec.pdf",
+        "page": 2,
+        "location": "title block"
+      },
+      "status": "confirmed",
+      "type": "text",
+      "content": "Copper thickness: 1 oz"
+    },
+    {
+      "quote": "板材：FR-4",
+      "source": {
+        "file": "spec.pdf",
+        "page": 2,
+        "location": "title block"
+      },
+      "status": "confirmed",
+      "type": "text",
+      "content": "板材：FR-4"
+    },
+    {
+      "quote": "Material: FR4",
+      "source": {
+        "file": "email.eml",
+        "paragraph": 3,
+        "location": "email body"
+      },
+      "status": "confirmed",
+      "type": "text",
+      "content": "Material: FR4"
+    },
+    {
+      "quote": "表面处理：沉金",
+      "source": {
+        "file": "email.eml",
+        "paragraph": 3,
+        "location": "email body"
+      },
+      "status": "confirmed",
+      "type": "text",
+      "content": "表面处理：沉金"
+    },
+    {
+      "quote": "Surface finish: ENIG",
+      "source": {
+        "file": "notes.txt",
+        "line": 4,
+        "location": "engineering notes"
+      },
+      "status": "confirmed",
+      "type": "text",
+      "content": "Surface finish: ENIG"
+    },
+    {
+      "quote": "阻焊：绿油",
+      "source": {
+        "file": "notes.txt",
+        "line": 4,
+        "location": "engineering notes"
+      },
+      "status": "confirmed",
+      "type": "text",
+      "content": "阻焊：绿油"
+    },
+    {
+      "quote": "Solder mask: green",
+      "source": {
+        "file": "drawing.pdf",
+        "page": 1,
+        "location": "technical notes"
+      },
+      "status": "confirmed",
+      "type": "text",
+      "content": "Solder mask: green"
+    }
+  ]
+}

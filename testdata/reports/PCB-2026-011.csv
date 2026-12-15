@@ -1,0 +1,18 @@
+﻿order_id,item,value,status,conflict,resolved_by_precedence,sources
+PCB-2026-011,板材,FR4,confirmed,false,false,"板材：FR-4 [{""file"": ""drawing.pdf"", ""page"": 1, ""location"": ""technical notes""}] | Material: FR4 [{""file"": ""spec.pdf"", ""page"": 2, ""location"": ""title block""}]"
+PCB-2026-011,表面处理,ENIG,confirmed,false,false,"表面处理：沉金 [{""file"": ""spec.pdf"", ""page"": 2, ""location"": ""title block""}] | Surface finish: ENIG [{""file"": ""email.eml"", ""paragraph"": 3, ""location"": ""email body""}]"
+PCB-2026-011,阻焊颜色,绿色,confirmed,false,false,"阻焊：绿油 [{""file"": ""email.eml"", ""paragraph"": 3, ""location"": ""email body""}] | Solder mask: green [{""file"": ""notes.txt"", ""line"": 4, ""location"": ""engineering notes""}]"
+PCB-2026-011,字符颜色,黑色,confirmed,true,true,"字符：白字 [{""file"": ""notes.txt"", ""line"": 4, ""location"": ""engineering notes""}] | Silkscreen: white [{""file"": ""drawing.pdf"", ""page"": 1, ""location"": ""technical notes""}] | 以本邮件为准，字符：黑字 [{""file"": ""email.eml"", ""paragraph"": 6, ""location"": ""customer mail""}]"
+PCB-2026-011,阻抗,50 Ω,confirmed,false,false,"阻抗：50Ω [{""file"": ""drawing.pdf"", ""page"": 1, ""location"": ""technical notes""}] | Impedance: 50 ohm [{""file"": ""spec.pdf"", ""page"": 2, ""location"": ""title block""}]"
+PCB-2026-011,公差,±0.1 mm,confirmed,false,false,"公差：±0.1 mm [{""file"": ""spec.pdf"", ""page"": 2, ""location"": ""title block""}] | Tolerance: ±0.1mm [{""file"": ""email.eml"", ""paragraph"": 3, ""location"": ""email body""}]"
+PCB-2026-011,验收标准,IPC-A-600,confirmed,false,false,"验收：IPC-A-600G [{""file"": ""email.eml"", ""paragraph"": 3, ""location"": ""email body""}] | Acceptance: IPC-A-600 [{""file"": ""notes.txt"", ""line"": 4, ""location"": ""engineering notes""}]"
+PCB-2026-011,特殊工艺,盲孔,confirmed,false,false,"特殊工艺：盲孔 [{""file"": ""notes.txt"", ""line"": 4, ""location"": ""engineering notes""}] | Special process: blind vias [{""file"": ""drawing.pdf"", ""page"": 1, ""location"": ""technical notes""}]"
+PCB-2026-011,层数,,missing,,,
+PCB-2026-011,板厚,,missing,,,
+PCB-2026-011,铜厚,,missing,,,
+PCB-2026-011,拼板方式,,missing,,,
+PCB-2026-011,交期,,missing,,,
+PCB-2026-011,外形尺寸,,missing,,,
+PCB-2026-011,锡膏类型,,missing,,,
+PCB-2026-011,表面镀层,,missing,,,
+PCB-2026-011,电测方式,,missing,,,

@@ -1,0 +1,18 @@
+﻿order_id,item,value,status,conflict,resolved_by_precedence,sources
+PCB-2026-016,层数,6 层,confirmed,false,false,"层数：6 层 [{""file"": ""drawing.pdf"", ""page"": 1, ""location"": ""technical notes""}] | Layers: 6 [{""file"": ""spec.pdf"", ""page"": 2, ""location"": ""title block""}]"
+PCB-2026-016,板厚,1.6 mm,confirmed,false,false,"板厚：1.6 mm [{""file"": ""spec.pdf"", ""page"": 2, ""location"": ""title block""}] | Board thickness: 63 mil [{""file"": ""email.eml"", ""paragraph"": 3, ""location"": ""email body""}]"
+PCB-2026-016,铜厚,1 oz,confirmed,false,false,"铜厚：35 µm [{""file"": ""email.eml"", ""paragraph"": 3, ""location"": ""email body""}] | Copper thickness: 1 oz [{""file"": ""notes.txt"", ""line"": 4, ""location"": ""engineering notes""}]"
+PCB-2026-016,板材,FR4,confirmed,false,false,"板材：FR-4 [{""file"": ""notes.txt"", ""line"": 4, ""location"": ""engineering notes""}] | Material: FR4 [{""file"": ""drawing.pdf"", ""page"": 1, ""location"": ""technical notes""}]"
+PCB-2026-016,外形尺寸,100 × 80 mm,confirmed,false,false,"外形尺寸：100×80 mm [{""file"": ""drawing.pdf"", ""page"": 1, ""location"": ""technical notes""}] | Board size: 100 x 80 mm [{""file"": ""spec.pdf"", ""page"": 2, ""location"": ""title block""}]"
+PCB-2026-016,锡膏类型,SAC305,needs_review,false,false,"锡膏：SAC305 [{""file"": ""spec.pdf"", ""page"": 2, ""location"": ""title block""}] | Solder paste: SAC305 [{""file"": ""email.eml"", ""paragraph"": 3, ""location"": ""email body""}]"
+PCB-2026-016,表面镀层,电镀硬金,confirmed,false,false,"表面镀层：电镀硬金 [{""file"": ""email.eml"", ""paragraph"": 3, ""location"": ""email body""}] | Surface plating: hard gold [{""file"": ""notes.txt"", ""line"": 4, ""location"": ""engineering notes""}]"
+PCB-2026-016,电测方式,飞针测试,confirmed,false,false,"电测：飞针 [{""file"": ""notes.txt"", ""line"": 4, ""location"": ""engineering notes""}] | Electrical test: flying probe [{""file"": ""drawing.pdf"", ""page"": 1, ""location"": ""technical notes""}]"
+PCB-2026-016,表面处理,,missing,,,
+PCB-2026-016,阻焊颜色,,missing,,,
+PCB-2026-016,字符颜色,,missing,,,
+PCB-2026-016,阻抗,,missing,,,
+PCB-2026-016,公差,,missing,,,
+PCB-2026-016,验收标准,,missing,,,
+PCB-2026-016,特殊工艺,,missing,,,
+PCB-2026-016,拼板方式,,missing,,,
+PCB-2026-016,交期,,missing,,,

@@ -1,0 +1,293 @@
+{
+  "order_id": "PCB-2026-005",
+  "requirements": [
+    {
+      "item": "公差",
+      "key": "tolerance",
+      "value": "±0.1 mm",
+      "status": "confirmed",
+      "conflict": false,
+      "resolved_by_precedence": false,
+      "sources": [
+        {
+          "quote": "公差：±0.1 mm",
+          "source": {
+            "file": "drawing.pdf",
+            "page": 1,
+            "location": "technical notes"
+          },
+          "status": "confirmed"
+        },
+        {
+          "quote": "Tolerance: ±0.1mm",
+          "source": {
+            "file": "spec.pdf",
+            "page": 2,
+            "location": "title block"
+          },
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "item": "验收标准",
+      "key": "acceptance",
+      "value": "IPC-A-600",
+      "status": "confirmed",
+      "conflict": false,
+      "resolved_by_precedence": false,
+      "sources": [
+        {
+          "quote": "验收：IPC-A-600G",
+          "source": {
+            "file": "spec.pdf",
+            "page": 2,
+            "location": "title block"
+          },
+          "status": "confirmed"
+        },
+        {
+          "quote": "Acceptance: IPC-A-600",
+          "source": {
+            "file": "email.eml",
+            "paragraph": 3,
+            "location": "email body"
+          },
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "item": "特殊工艺",
+      "key": "special_process",
+      "value": "盲孔",
+      "status": "confirmed",
+      "conflict": false,
+      "resolved_by_precedence": false,
+      "sources": [
+        {
+          "quote": "特殊工艺：盲孔",
+          "source": {
+            "file": "email.eml",
+            "paragraph": 3,
+            "location": "email body"
+          },
+          "status": "confirmed"
+        },
+        {
+          "quote": "Special process: blind vias",
+          "source": {
+            "file": "notes.txt",
+            "line": 4,
+            "location": "engineering notes"
+          },
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "item": "拼板方式",
+      "key": "panelization",
+      "value": "V-CUT",
+      "status": "confirmed",
+      "conflict": false,
+      "resolved_by_precedence": false,
+      "sources": [
+        {
+          "quote": "拼板：V-CUT",
+          "source": {
+            "file": "notes.txt",
+            "line": 4,
+            "location": "engineering notes"
+          },
+          "status": "confirmed"
+        },
+        {
+          "quote": "Panelization: V-CUT",
+          "source": {
+            "file": "drawing.pdf",
+            "page": 1,
+            "location": "technical notes"
+          },
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "item": "交期",
+      "key": "delivery",
+      "value": "7 天",
+      "status": "confirmed",
+      "conflict": false,
+      "resolved_by_precedence": false,
+      "sources": [
+        {
+          "quote": "交期：7天",
+          "source": {
+            "file": "drawing.pdf",
+            "page": 1,
+            "location": "technical notes"
+          },
+          "status": "confirmed"
+        },
+        {
+          "quote": "Delivery: 7 days",
+          "source": {
+            "file": "spec.pdf",
+            "page": 2,
+            "location": "title block"
+          },
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "item": "外形尺寸",
+      "key": "board_size",
+      "value": "100 × 80 mm",
+      "status": "confirmed",
+      "conflict": false,
+      "resolved_by_precedence": false,
+      "sources": [
+        {
+          "quote": "外形尺寸：100×80 mm",
+          "source": {
+            "file": "spec.pdf",
+            "page": 2,
+            "location": "title block"
+          },
+          "status": "confirmed"
+        },
+        {
+          "quote": "Board size: 100 x 80 mm",
+          "source": {
+            "file": "email.eml",
+            "paragraph": 3,
+            "location": "email body"
+          },
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "item": "锡膏类型",
+      "key": "solder_paste",
+      "value": "SAC305",
+      "status": "confirmed",
+      "conflict": false,
+      "resolved_by_precedence": false,
+      "sources": [
+        {
+          "quote": "锡膏：SAC305",
+          "source": {
+            "file": "email.eml",
+            "paragraph": 3,
+            "location": "email body"
+          },
+          "status": "confirmed"
+        },
+        {
+          "quote": "Solder paste: SAC305",
+          "source": {
+            "file": "notes.txt",
+            "line": 4,
+            "location": "engineering notes"
+          },
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "item": "表面镀层",
+      "key": "surface_plating",
+      "value": null,
+      "status": "needs_review",
+      "conflict": true,
+      "resolved_by_precedence": false,
+      "sources": [
+        {
+          "quote": "表面镀层：电镀硬金",
+          "source": {
+            "file": "notes.txt",
+            "line": 4,
+            "location": "engineering notes"
+          },
+          "status": "confirmed"
+        },
+        {
+          "quote": "Surface plating: hard gold",
+          "source": {
+            "file": "drawing.pdf",
+            "page": 1,
+            "location": "technical notes"
+          },
+          "status": "confirmed"
+        },
+        {
+          "quote": "表面镀层：镀铜",
+          "source": {
+            "file": "email.eml",
+            "paragraph": 5,
+            "location": "customer mail"
+          },
+          "status": "confirmed"
+        }
+      ],
+      "conflict_values": [
+        {
+          "value": "电镀硬金",
+          "sources": [
+            {
+              "quote": "表面镀层：电镀硬金",
+              "source": {
+                "file": "notes.txt",
+                "line": 4,
+                "location": "engineering notes"
+              }
+            },
+            {
+              "quote": "Surface plating: hard gold",
+              "source": {
+                "file": "drawing.pdf",
+                "page": 1,
+                "location": "technical notes"
+              }
+            }
+          ]
+        },
+        {
+          "value": "镀铜",
+          "sources": [
+            {
+              "quote": "表面镀层：镀铜",
+              "source": {
+                "file": "email.eml",
+                "paragraph": 5,
+                "location": "customer mail"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "missing": [
+    "层数",
+    "板厚",
+    "铜厚",
+    "板材",
+    "表面处理",
+    "阻焊颜色",
+    "字符颜色",
+    "阻抗",
+    "电测方式"
+  ],
+  "unresolved": [],
+  "summary": {
+    "total_requirements": 8,
+    "conflicts": 1,
+    "unresolved_conflicts": 1,
+    "needs_review": 1,
+    "missing_count": 9
+  }
+}

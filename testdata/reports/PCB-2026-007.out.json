@@ -1,0 +1,293 @@
+{
+  "order_id": "PCB-2026-007",
+  "requirements": [
+    {
+      "item": "层数",
+      "key": "layers",
+      "value": "6 层",
+      "status": "confirmed",
+      "conflict": false,
+      "resolved_by_precedence": false,
+      "sources": [
+        {
+          "quote": "层数：6 层",
+          "source": {
+            "file": "spec.pdf",
+            "page": 2,
+            "location": "title block"
+          },
+          "status": "confirmed"
+        },
+        {
+          "quote": "Layers: 6",
+          "source": {
+            "file": "email.eml",
+            "paragraph": 3,
+            "location": "email body"
+          },
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "item": "板厚",
+      "key": "board_thickness",
+      "value": "1.6 mm",
+      "status": "confirmed",
+      "conflict": false,
+      "resolved_by_precedence": false,
+      "sources": [
+        {
+          "quote": "板厚：1.6 mm",
+          "source": {
+            "file": "email.eml",
+            "paragraph": 3,
+            "location": "email body"
+          },
+          "status": "confirmed"
+        },
+        {
+          "quote": "Board thickness: 63 mil",
+          "source": {
+            "file": "notes.txt",
+            "line": 4,
+            "location": "engineering notes"
+          },
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "item": "铜厚",
+      "key": "copper",
+      "value": "1 oz",
+      "status": "confirmed",
+      "conflict": false,
+      "resolved_by_precedence": false,
+      "sources": [
+        {
+          "quote": "铜厚：35 µm",
+          "source": {
+            "file": "notes.txt",
+            "line": 4,
+            "location": "engineering notes"
+          },
+          "status": "confirmed"
+        },
+        {
+          "quote": "Copper thickness: 1 oz",
+          "source": {
+            "file": "drawing.pdf",
+            "page": 1,
+            "location": "technical notes"
+          },
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "item": "交期",
+      "key": "delivery",
+      "value": "7 天",
+      "status": "confirmed",
+      "conflict": false,
+      "resolved_by_precedence": false,
+      "sources": [
+        {
+          "quote": "交期：7天",
+          "source": {
+            "file": "drawing.pdf",
+            "page": 1,
+            "location": "technical notes"
+          },
+          "status": "confirmed"
+        },
+        {
+          "quote": "Delivery: 7 days",
+          "source": {
+            "file": "spec.pdf",
+            "page": 2,
+            "location": "title block"
+          },
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "item": "外形尺寸",
+      "key": "board_size",
+      "value": null,
+      "status": "needs_review",
+      "conflict": true,
+      "resolved_by_precedence": false,
+      "sources": [
+        {
+          "quote": "外形尺寸：100×80 mm",
+          "source": {
+            "file": "spec.pdf",
+            "page": 2,
+            "location": "title block"
+          },
+          "status": "confirmed"
+        },
+        {
+          "quote": "Board size: 100 x 80 mm",
+          "source": {
+            "file": "email.eml",
+            "paragraph": 3,
+            "location": "email body"
+          },
+          "status": "confirmed"
+        },
+        {
+          "quote": "外形尺寸：120×100 mm",
+          "source": {
+            "file": "email.eml",
+            "paragraph": 5,
+            "location": "customer mail"
+          },
+          "status": "confirmed"
+        }
+      ],
+      "conflict_values": [
+        {
+          "value": "100 × 80 mm",
+          "sources": [
+            {
+              "quote": "外形尺寸：100×80 mm",
+              "source": {
+                "file": "spec.pdf",
+                "page": 2,
+                "location": "title block"
+              }
+            },
+            {
+              "quote": "Board size: 100 x 80 mm",
+              "source": {
+                "file": "email.eml",
+                "paragraph": 3,
+                "location": "email body"
+              }
+            }
+          ]
+        },
+        {
+          "value": "120 × 100 mm",
+          "sources": [
+            {
+              "quote": "外形尺寸：120×100 mm",
+              "source": {
+                "file": "email.eml",
+                "paragraph": 5,
+                "location": "customer mail"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "item": "锡膏类型",
+      "key": "solder_paste",
+      "value": "SAC305",
+      "status": "confirmed",
+      "conflict": false,
+      "resolved_by_precedence": false,
+      "sources": [
+        {
+          "quote": "锡膏：SAC305",
+          "source": {
+            "file": "email.eml",
+            "paragraph": 3,
+            "location": "email body"
+          },
+          "status": "confirmed"
+        },
+        {
+          "quote": "Solder paste: SAC305",
+          "source": {
+            "file": "notes.txt",
+            "line": 4,
+            "location": "engineering notes"
+          },
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "item": "表面镀层",
+      "key": "surface_plating",
+      "value": "电镀硬金",
+      "status": "confirmed",
+      "conflict": false,
+      "resolved_by_precedence": false,
+      "sources": [
+        {
+          "quote": "表面镀层：电镀硬金",
+          "source": {
+            "file": "notes.txt",
+            "line": 4,
+            "location": "engineering notes"
+          },
+          "status": "confirmed"
+        },
+        {
+          "quote": "Surface plating: hard gold",
+          "source": {
+            "file": "drawing.pdf",
+            "page": 1,
+            "location": "technical notes"
+          },
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "item": "电测方式",
+      "key": "test",
+      "value": "飞针测试",
+      "status": "confirmed",
+      "conflict": false,
+      "resolved_by_precedence": false,
+      "sources": [
+        {
+          "quote": "电测：飞针",
+          "source": {
+            "file": "drawing.pdf",
+            "page": 1,
+            "location": "technical notes"
+          },
+          "status": "confirmed"
+        },
+        {
+          "quote": "Electrical test: flying probe",
+          "source": {
+            "file": "spec.pdf",
+            "page": 2,
+            "location": "title block"
+          },
+          "status": "confirmed"
+        }
+      ]
+    }
+  ],
+  "missing": [
+    "板材",
+    "表面处理",
+    "阻焊颜色",
+    "字符颜色",
+    "阻抗",
+    "公差",
+    "验收标准",
+    "特殊工艺",
+    "拼板方式"
+  ],
+  "unresolved": [],
+  "summary": {
+    "total_requirements": 8,
+    "conflicts": 1,
+    "unresolved_conflicts": 1,
+    "needs_review": 1,
+    "missing_count": 9
+  }
+}

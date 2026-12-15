@@ -1,0 +1,60 @@
+{
+  "order_id": "PCB-2026-001",
+  "requirements": {
+    "layers": {
+      "value": "6 层",
+      "status": "confirmed",
+      "conflict": false
+    },
+    "board_thickness": {
+      "value": "1.6 mm",
+      "status": "confirmed",
+      "conflict": false
+    },
+    "copper": {
+      "value": "1 oz",
+      "status": "confirmed",
+      "conflict": false
+    },
+    "material": {
+      "value": null,
+      "status": "needs_review",
+      "conflict": true
+    },
+    "surface_finish": {
+      "value": "ENIG",
+      "status": "confirmed",
+      "conflict": false
+    },
+    "solder_mask": {
+      "value": "绿色",
+      "status": "confirmed",
+      "conflict": false
+    },
+    "silkscreen": {
+      "value": "白色",
+      "status": "confirmed",
+      "conflict": false
+    },
+    "impedance": {
+      "value": "50 Ω",
+      "status": "confirmed",
+      "conflict": false
+    }
+  },
+  "conflicts": [
+    "material"
+  ],
+  "resolved": [],
+  "missing": [
+    "tolerance",
+    "acceptance",
+    "special_process",
+    "panelization",
+    "delivery",
+    "board_size",
+    "solder_paste",
+    "surface_plating",
+    "test"
+  ]
+}

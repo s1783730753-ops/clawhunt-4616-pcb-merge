@@ -1,0 +1,18 @@
+﻿order_id,item,value,status,conflict,resolved_by_precedence,sources
+PCB-2026-008,层数,6 层,confirmed,false,false,"层数：6 层 [{""file"": ""notes.txt"", ""line"": 4, ""location"": ""engineering notes""}] | Layers: 6 [{""file"": ""drawing.pdf"", ""page"": 1, ""location"": ""technical notes""}]"
+PCB-2026-008,板厚,1.6 mm,confirmed,false,false,"板厚：1.6 mm [{""file"": ""drawing.pdf"", ""page"": 1, ""location"": ""technical notes""}] | Board thickness: 63 mil [{""file"": ""spec.pdf"", ""page"": 2, ""location"": ""title block""}]"
+PCB-2026-008,铜厚,1 oz,confirmed,false,false,"铜厚：35 µm [{""file"": ""spec.pdf"", ""page"": 2, ""location"": ""title block""}] | Copper thickness: 1 oz [{""file"": ""email.eml"", ""paragraph"": 3, ""location"": ""email body""}]"
+PCB-2026-008,板材,FR4,confirmed,false,false,"板材：FR-4 [{""file"": ""email.eml"", ""paragraph"": 3, ""location"": ""email body""}] | Material: FR4 [{""file"": ""notes.txt"", ""line"": 4, ""location"": ""engineering notes""}]"
+PCB-2026-008,表面处理,ENIG,confirmed,false,false,"表面处理：沉金 [{""file"": ""notes.txt"", ""line"": 4, ""location"": ""engineering notes""}] | Surface finish: ENIG [{""file"": ""drawing.pdf"", ""page"": 1, ""location"": ""technical notes""}]"
+PCB-2026-008,锡膏类型,SAC305,confirmed,false,false,"锡膏：SAC305 [{""file"": ""drawing.pdf"", ""page"": 1, ""location"": ""technical notes""}] | Solder paste: SAC305 [{""file"": ""spec.pdf"", ""page"": 2, ""location"": ""title block""}]"
+PCB-2026-008,表面镀层,电镀硬金,confirmed,false,false,"表面镀层：电镀硬金 [{""file"": ""spec.pdf"", ""page"": 2, ""location"": ""title block""}] | Surface plating: hard gold [{""file"": ""email.eml"", ""paragraph"": 3, ""location"": ""email body""}]"
+PCB-2026-008,电测方式,,needs_review,true,false,"电测：飞针 [{""file"": ""email.eml"", ""paragraph"": 3, ""location"": ""email body""}] | Electrical test: flying probe [{""file"": ""notes.txt"", ""line"": 4, ""location"": ""engineering notes""}] | 电测：测试 [{""file"": ""email.eml"", ""paragraph"": 5, ""location"": ""customer mail""}]"
+PCB-2026-008,阻焊颜色,,missing,,,
+PCB-2026-008,字符颜色,,missing,,,
+PCB-2026-008,阻抗,,missing,,,
+PCB-2026-008,公差,,missing,,,
+PCB-2026-008,验收标准,,missing,,,
+PCB-2026-008,特殊工艺,,missing,,,
+PCB-2026-008,拼板方式,,missing,,,
+PCB-2026-008,交期,,missing,,,
+PCB-2026-008,外形尺寸,,missing,,,

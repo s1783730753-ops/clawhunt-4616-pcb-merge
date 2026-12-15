@@ -1,0 +1,10 @@
+{
+  "order_id": "DEMO-001",
+  "entries": [
+    {"quote":"层数：6 层","source":{"file":"drawing.pdf","page":1},"status":"confirmed","type":"text","content":"层数：6 层"},
+    {"quote":"Layers: 6","source":{"file":"spec.pdf","page":2},"status":"confirmed","type":"text","content":"Layers: 6"},
+    {"quote":"Board thickness: 63 mil","source":{"file":"drawing.pdf","page":1},"status":"confirmed","type":"text","content":"Board thickness: 63 mil"},
+    {"quote":"表面处理：沉金","source":{"file":"drawing.pdf","page":1},"status":"confirmed","type":"text","content":"表面处理：沉金"},
+    {"quote":"Surface finish: HASL","source":{"file":"email.eml","paragraph":2},"status":"confirmed","type":"text","content":"Surface finish: HASL"}
+  ]
+}

@@ -1,0 +1,18 @@
+﻿order_id,item,value,status,conflict,resolved_by_precedence,sources
+PCB-2026-006,层数,6 层,confirmed,false,false,"层数：6 层 [{""file"": ""notes.txt"", ""line"": 4, ""location"": ""engineering notes""}] | Layers: 6 [{""file"": ""drawing.pdf"", ""page"": 1, ""location"": ""technical notes""}]"
+PCB-2026-006,特殊工艺,,needs_review,true,false,"特殊工艺：盲孔 [{""file"": ""drawing.pdf"", ""page"": 1, ""location"": ""technical notes""}] | Special process: blind vias [{""file"": ""spec.pdf"", ""page"": 2, ""location"": ""title block""}] | 特殊工艺：盲孔、背钻 [{""file"": ""email.eml"", ""paragraph"": 5, ""location"": ""customer mail""}]"
+PCB-2026-006,拼板方式,V-CUT,confirmed,false,false,"拼板：V-CUT [{""file"": ""spec.pdf"", ""page"": 2, ""location"": ""title block""}] | Panelization: V-CUT [{""file"": ""email.eml"", ""paragraph"": 3, ""location"": ""email body""}]"
+PCB-2026-006,交期,7 天,confirmed,false,false,"交期：7天 [{""file"": ""email.eml"", ""paragraph"": 3, ""location"": ""email body""}] | Delivery: 7 days [{""file"": ""notes.txt"", ""line"": 4, ""location"": ""engineering notes""}]"
+PCB-2026-006,外形尺寸,100 × 80 mm,confirmed,false,false,"外形尺寸：100×80 mm [{""file"": ""notes.txt"", ""line"": 4, ""location"": ""engineering notes""}] | Board size: 100 x 80 mm [{""file"": ""drawing.pdf"", ""page"": 1, ""location"": ""technical notes""}]"
+PCB-2026-006,锡膏类型,SAC305,confirmed,false,false,"锡膏：SAC305 [{""file"": ""drawing.pdf"", ""page"": 1, ""location"": ""technical notes""}] | Solder paste: SAC305 [{""file"": ""spec.pdf"", ""page"": 2, ""location"": ""title block""}]"
+PCB-2026-006,表面镀层,电镀硬金,confirmed,false,false,"表面镀层：电镀硬金 [{""file"": ""spec.pdf"", ""page"": 2, ""location"": ""title block""}] | Surface plating: hard gold [{""file"": ""email.eml"", ""paragraph"": 3, ""location"": ""email body""}]"
+PCB-2026-006,电测方式,飞针测试,confirmed,false,false,"电测：飞针 [{""file"": ""email.eml"", ""paragraph"": 3, ""location"": ""email body""}] | Electrical test: flying probe [{""file"": ""notes.txt"", ""line"": 4, ""location"": ""engineering notes""}]"
+PCB-2026-006,板厚,,missing,,,
+PCB-2026-006,铜厚,,missing,,,
+PCB-2026-006,板材,,missing,,,
+PCB-2026-006,表面处理,,missing,,,
+PCB-2026-006,阻焊颜色,,missing,,,
+PCB-2026-006,字符颜色,,missing,,,
+PCB-2026-006,阻抗,,missing,,,
+PCB-2026-006,公差,,missing,,,
+PCB-2026-006,验收标准,,missing,,,

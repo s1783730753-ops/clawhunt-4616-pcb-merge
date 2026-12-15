@@ -1,0 +1,18 @@
+﻿order_id,item,value,status,conflict,resolved_by_precedence,sources
+PCB-2026-014,验收标准,IPC-A-600,confirmed,false,false,"验收：IPC-A-600G [{""file"": ""drawing.pdf"", ""page"": 1, ""location"": ""technical notes""}] | Acceptance: IPC-A-600 [{""file"": ""spec.pdf"", ""page"": 2, ""location"": ""title block""}]"
+PCB-2026-014,特殊工艺,盲孔,confirmed,false,false,"特殊工艺：盲孔 [{""file"": ""spec.pdf"", ""page"": 2, ""location"": ""title block""}] | Special process: blind vias [{""file"": ""email.eml"", ""paragraph"": 3, ""location"": ""email body""}]"
+PCB-2026-014,拼板方式,V-CUT,confirmed,false,false,"拼板：V-CUT [{""file"": ""email.eml"", ""paragraph"": 3, ""location"": ""email body""}] | Panelization: V-CUT [{""file"": ""notes.txt"", ""line"": 4, ""location"": ""engineering notes""}]"
+PCB-2026-014,交期,7 天,confirmed,false,false,"交期：7天 [{""file"": ""notes.txt"", ""line"": 4, ""location"": ""engineering notes""}] | Delivery: 7 days [{""file"": ""drawing.pdf"", ""page"": 1, ""location"": ""technical notes""}]"
+PCB-2026-014,外形尺寸,100 × 80 mm,confirmed,false,false,"外形尺寸：100×80 mm [{""file"": ""drawing.pdf"", ""page"": 1, ""location"": ""technical notes""}] | Board size: 100 x 80 mm [{""file"": ""spec.pdf"", ""page"": 2, ""location"": ""title block""}]"
+PCB-2026-014,锡膏类型,SAC305,confirmed,false,false,"锡膏：SAC305 [{""file"": ""spec.pdf"", ""page"": 2, ""location"": ""title block""}] | Solder paste: SAC305 [{""file"": ""email.eml"", ""paragraph"": 3, ""location"": ""email body""}]"
+PCB-2026-014,表面镀层,电镀硬金,confirmed,false,false,"表面镀层：电镀硬金 [{""file"": ""email.eml"", ""paragraph"": 3, ""location"": ""email body""}] | Surface plating: hard gold [{""file"": ""notes.txt"", ""line"": 4, ""location"": ""engineering notes""}]"
+PCB-2026-014,电测方式,飞针测试,needs_review,false,false,"电测：飞针 [{""file"": ""notes.txt"", ""line"": 4, ""location"": ""engineering notes""}] | Electrical test: flying probe [{""file"": ""drawing.pdf"", ""page"": 1, ""location"": ""technical notes""}]"
+PCB-2026-014,层数,,missing,,,
+PCB-2026-014,板厚,,missing,,,
+PCB-2026-014,铜厚,,missing,,,
+PCB-2026-014,板材,,missing,,,
+PCB-2026-014,表面处理,,missing,,,
+PCB-2026-014,阻焊颜色,,missing,,,
+PCB-2026-014,字符颜色,,missing,,,
+PCB-2026-014,阻抗,,missing,,,
+PCB-2026-014,公差,,missing,,,

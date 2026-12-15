@@ -1,0 +1,60 @@
+{
+  "order_id": "PCB-2026-010",
+  "requirements": {
+    "board_thickness": {
+      "value": "1.6 mm",
+      "status": "confirmed",
+      "conflict": false
+    },
+    "copper": {
+      "value": "1 oz",
+      "status": "confirmed",
+      "conflict": false
+    },
+    "material": {
+      "value": "FR4",
+      "status": "confirmed",
+      "conflict": false
+    },
+    "surface_finish": {
+      "value": "ENIG",
+      "status": "confirmed",
+      "conflict": false
+    },
+    "solder_mask": {
+      "value": null,
+      "status": "needs_review",
+      "conflict": true
+    },
+    "silkscreen": {
+      "value": "白色",
+      "status": "confirmed",
+      "conflict": false
+    },
+    "impedance": {
+      "value": "50 Ω",
+      "status": "confirmed",
+      "conflict": false
+    },
+    "tolerance": {
+      "value": "±0.1 mm",
+      "status": "confirmed",
+      "conflict": false
+    }
+  },
+  "conflicts": [
+    "solder_mask"
+  ],
+  "resolved": [],
+  "missing": [
+    "layers",
+    "acceptance",
+    "special_process",
+    "panelization",
+    "delivery",
+    "board_size",
+    "solder_paste",
+    "surface_plating",
+    "test"
+  ]
+}

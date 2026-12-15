@@ -1,0 +1,63 @@
+{
+  "order_id": "PCB-2026-013",
+  "requirements": {
+    "impedance": {
+      "value": "50 Ω",
+      "status": "confirmed",
+      "conflict": false
+    },
+    "tolerance": {
+      "value": "±0.1 mm",
+      "status": "confirmed",
+      "conflict": false
+    },
+    "acceptance": {
+      "value": "IPC-A-600",
+      "status": "confirmed",
+      "conflict": false
+    },
+    "special_process": {
+      "value": "盲孔",
+      "status": "confirmed",
+      "conflict": false
+    },
+    "panelization": {
+      "value": "V-CUT",
+      "status": "confirmed",
+      "conflict": false
+    },
+    "delivery": {
+      "value": "14 天",
+      "status": "confirmed",
+      "conflict": true,
+      "resolved": true
+    },
+    "board_size": {
+      "value": "100 × 80 mm",
+      "status": "confirmed",
+      "conflict": false
+    },
+    "solder_paste": {
+      "value": "SAC305",
+      "status": "confirmed",
+      "conflict": false
+    }
+  },
+  "conflicts": [
+    "delivery"
+  ],
+  "resolved": [
+    "delivery"
+  ],
+  "missing": [
+    "layers",
+    "board_thickness",
+    "copper",
+    "material",
+    "surface_finish",
+    "solder_mask",
+    "silkscreen",
+    "surface_plating",
+    "test"
+  ]
+}

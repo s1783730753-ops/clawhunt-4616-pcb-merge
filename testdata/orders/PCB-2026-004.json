@@ -1,0 +1,192 @@
+{
+  "order_id": "PCB-2026-004",
+  "entries": [
+    {
+      "quote": "字符：白字",
+      "source": {
+        "file": "drawing.pdf",
+        "page": 1,
+        "location": "technical notes"
+      },
+      "status": "confirmed",
+      "type": "text",
+      "content": "字符：白字"
+    },
+    {
+      "quote": "Silkscreen: white",
+      "source": {
+        "file": "spec.pdf",
+        "page": 2,
+        "location": "title block"
+      },
+      "status": "confirmed",
+      "type": "text",
+      "content": "Silkscreen: white"
+    },
+    {
+      "quote": "阻抗：50Ω",
+      "source": {
+        "file": "spec.pdf",
+        "page": 2,
+        "location": "title block"
+      },
+      "status": "confirmed",
+      "type": "text",
+      "content": "阻抗：50Ω"
+    },
+    {
+      "quote": "Impedance: 50 ohm",
+      "source": {
+        "file": "email.eml",
+        "paragraph": 3,
+        "location": "email body"
+      },
+      "status": "confirmed",
+      "type": "text",
+      "content": "Impedance: 50 ohm"
+    },
+    {
+      "quote": "公差：±0.1 mm",
+      "source": {
+        "file": "email.eml",
+        "paragraph": 3,
+        "location": "email body"
+      },
+      "status": "confirmed",
+      "type": "text",
+      "content": "公差：±0.1 mm"
+    },
+    {
+      "quote": "Tolerance: ±0.1mm",
+      "source": {
+        "file": "notes.txt",
+        "line": 4,
+        "location": "engineering notes"
+      },
+      "status": "confirmed",
+      "type": "text",
+      "content": "Tolerance: ±0.1mm"
+    },
+    {
+      "quote": "验收：IPC-A-600G",
+      "source": {
+        "file": "notes.txt",
+        "line": 4,
+        "location": "engineering notes"
+      },
+      "status": "confirmed",
+      "type": "text",
+      "content": "验收：IPC-A-600G"
+    },
+    {
+      "quote": "Acceptance: IPC-A-600",
+      "source": {
+        "file": "drawing.pdf",
+        "page": 1,
+        "location": "technical notes"
+      },
+      "status": "confirmed",
+      "type": "text",
+      "content": "Acceptance: IPC-A-600"
+    },
+    {
+      "quote": "特殊工艺：盲孔",
+      "source": {
+        "file": "drawing.pdf",
+        "page": 1,
+        "location": "technical notes"
+      },
+      "status": "confirmed",
+      "type": "text",
+      "content": "特殊工艺：盲孔"
+    },
+    {
+      "quote": "Special process: blind vias",
+      "source": {
+        "file": "spec.pdf",
+        "page": 2,
+        "location": "title block"
+      },
+      "status": "confirmed",
+      "type": "text",
+      "content": "Special process: blind vias"
+    },
+    {
+      "quote": "拼板：V-CUT",
+      "source": {
+        "file": "spec.pdf",
+        "page": 2,
+        "location": "title block"
+      },
+      "status": "confirmed",
+      "type": "text",
+      "content": "拼板：V-CUT"
+    },
+    {
+      "quote": "Panelization: V-CUT",
+      "source": {
+        "file": "email.eml",
+        "paragraph": 3,
+        "location": "email body"
+      },
+      "status": "confirmed",
+      "type": "text",
+      "content": "Panelization: V-CUT"
+    },
+    {
+      "quote": "交期：7天",
+      "source": {
+        "file": "email.eml",
+        "paragraph": 3,
+        "location": "email body"
+      },
+      "status": "confirmed",
+      "type": "text",
+      "content": "交期：7天"
+    },
+    {
+      "quote": "Delivery: 7 days",
+      "source": {
+        "file": "notes.txt",
+        "line": 4,
+        "location": "engineering notes"
+      },
+      "status": "confirmed",
+      "type": "text",
+      "content": "Delivery: 7 days"
+    },
+    {
+      "quote": "外形尺寸：100×80 mm",
+      "source": {
+        "file": "notes.txt",
+        "line": 4,
+        "location": "engineering notes"
+      },
+      "status": "confirmed",
+      "type": "text",
+      "content": "外形尺寸：100×80 mm"
+    },
+    {
+      "quote": "Board size: 100 x 80 mm",
+      "source": {
+        "file": "drawing.pdf",
+        "page": 1,
+        "location": "technical notes"
+      },
+      "status": "confirmed",
+      "type": "text",
+      "content": "Board size: 100 x 80 mm"
+    },
+    {
+      "quote": "交期：14天",
+      "source": {
+        "file": "email.eml",
+        "paragraph": 5,
+        "location": "customer mail"
+      },
+      "status": "confirmed",
+      "type": "text",
+      "content": "交期：14天"
+    }
+  ]
+}

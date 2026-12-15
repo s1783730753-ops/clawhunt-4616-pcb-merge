@@ -1,0 +1,18 @@
+﻿order_id,item,value,status,conflict,resolved_by_precedence,sources
+PCB-2026-007,层数,6 层,confirmed,false,false,"层数：6 层 [{""file"": ""spec.pdf"", ""page"": 2, ""location"": ""title block""}] | Layers: 6 [{""file"": ""email.eml"", ""paragraph"": 3, ""location"": ""email body""}]"
+PCB-2026-007,板厚,1.6 mm,confirmed,false,false,"板厚：1.6 mm [{""file"": ""email.eml"", ""paragraph"": 3, ""location"": ""email body""}] | Board thickness: 63 mil [{""file"": ""notes.txt"", ""line"": 4, ""location"": ""engineering notes""}]"
+PCB-2026-007,铜厚,1 oz,confirmed,false,false,"铜厚：35 µm [{""file"": ""notes.txt"", ""line"": 4, ""location"": ""engineering notes""}] | Copper thickness: 1 oz [{""file"": ""drawing.pdf"", ""page"": 1, ""location"": ""technical notes""}]"
+PCB-2026-007,交期,7 天,confirmed,false,false,"交期：7天 [{""file"": ""drawing.pdf"", ""page"": 1, ""location"": ""technical notes""}] | Delivery: 7 days [{""file"": ""spec.pdf"", ""page"": 2, ""location"": ""title block""}]"
+PCB-2026-007,外形尺寸,,needs_review,true,false,"外形尺寸：100×80 mm [{""file"": ""spec.pdf"", ""page"": 2, ""location"": ""title block""}] | Board size: 100 x 80 mm [{""file"": ""email.eml"", ""paragraph"": 3, ""location"": ""email body""}] | 外形尺寸：120×100 mm [{""file"": ""email.eml"", ""paragraph"": 5, ""location"": ""customer mail""}]"
+PCB-2026-007,锡膏类型,SAC305,confirmed,false,false,"锡膏：SAC305 [{""file"": ""email.eml"", ""paragraph"": 3, ""location"": ""email body""}] | Solder paste: SAC305 [{""file"": ""notes.txt"", ""line"": 4, ""location"": ""engineering notes""}]"
+PCB-2026-007,表面镀层,电镀硬金,confirmed,false,false,"表面镀层：电镀硬金 [{""file"": ""notes.txt"", ""line"": 4, ""location"": ""engineering notes""}] | Surface plating: hard gold [{""file"": ""drawing.pdf"", ""page"": 1, ""location"": ""technical notes""}]"
+PCB-2026-007,电测方式,飞针测试,confirmed,false,false,"电测：飞针 [{""file"": ""drawing.pdf"", ""page"": 1, ""location"": ""technical notes""}] | Electrical test: flying probe [{""file"": ""spec.pdf"", ""page"": 2, ""location"": ""title block""}]"
+PCB-2026-007,板材,,missing,,,
+PCB-2026-007,表面处理,,missing,,,
+PCB-2026-007,阻焊颜色,,missing,,,
+PCB-2026-007,字符颜色,,missing,,,
+PCB-2026-007,阻抗,,missing,,,
+PCB-2026-007,公差,,missing,,,
+PCB-2026-007,验收标准,,missing,,,
+PCB-2026-007,特殊工艺,,missing,,,
+PCB-2026-007,拼板方式,,missing,,,

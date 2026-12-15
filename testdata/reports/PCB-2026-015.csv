@@ -1,0 +1,18 @@
+﻿order_id,item,value,status,conflict,resolved_by_precedence,sources
+PCB-2026-015,层数,6 层,confirmed,false,false,"层数：6 层 [{""file"": ""email.eml"", ""paragraph"": 3, ""location"": ""email body""}] | Layers: 6 [{""file"": ""notes.txt"", ""line"": 4, ""location"": ""engineering notes""}]"
+PCB-2026-015,板厚,1.6 mm,confirmed,false,false,"板厚：1.6 mm [{""file"": ""notes.txt"", ""line"": 4, ""location"": ""engineering notes""}] | Board thickness: 63 mil [{""file"": ""drawing.pdf"", ""page"": 1, ""location"": ""technical notes""}]"
+PCB-2026-015,拼板方式,V-CUT,needs_review,false,false,"拼板：V-CUT [{""file"": ""drawing.pdf"", ""page"": 1, ""location"": ""technical notes""}] | Panelization: V-CUT [{""file"": ""spec.pdf"", ""page"": 2, ""location"": ""title block""}]"
+PCB-2026-015,交期,7 天,confirmed,false,false,"交期：7天 [{""file"": ""spec.pdf"", ""page"": 2, ""location"": ""title block""}] | Delivery: 7 days [{""file"": ""email.eml"", ""paragraph"": 3, ""location"": ""email body""}]"
+PCB-2026-015,外形尺寸,100 × 80 mm,confirmed,false,false,"外形尺寸：100×80 mm [{""file"": ""email.eml"", ""paragraph"": 3, ""location"": ""email body""}] | Board size: 100 x 80 mm [{""file"": ""notes.txt"", ""line"": 4, ""location"": ""engineering notes""}]"
+PCB-2026-015,锡膏类型,SAC305,confirmed,false,false,"锡膏：SAC305 [{""file"": ""notes.txt"", ""line"": 4, ""location"": ""engineering notes""}] | Solder paste: SAC305 [{""file"": ""drawing.pdf"", ""page"": 1, ""location"": ""technical notes""}]"
+PCB-2026-015,表面镀层,电镀硬金,confirmed,false,false,"表面镀层：电镀硬金 [{""file"": ""drawing.pdf"", ""page"": 1, ""location"": ""technical notes""}] | Surface plating: hard gold [{""file"": ""spec.pdf"", ""page"": 2, ""location"": ""title block""}]"
+PCB-2026-015,电测方式,飞针测试,confirmed,false,false,"电测：飞针 [{""file"": ""spec.pdf"", ""page"": 2, ""location"": ""title block""}] | Electrical test: flying probe [{""file"": ""email.eml"", ""paragraph"": 3, ""location"": ""email body""}]"
+PCB-2026-015,铜厚,,missing,,,
+PCB-2026-015,板材,,missing,,,
+PCB-2026-015,表面处理,,missing,,,
+PCB-2026-015,阻焊颜色,,missing,,,
+PCB-2026-015,字符颜色,,missing,,,
+PCB-2026-015,阻抗,,missing,,,
+PCB-2026-015,公差,,missing,,,
+PCB-2026-015,验收标准,,missing,,,
+PCB-2026-015,特殊工艺,,missing,,,

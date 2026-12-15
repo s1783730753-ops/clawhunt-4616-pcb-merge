@@ -1,0 +1,248 @@
+{
+  "order_id": "PCB-2026-017",
+  "requirements": [
+    {
+      "item": "层数",
+      "key": "layers",
+      "value": "6 层",
+      "status": "confirmed",
+      "conflict": false,
+      "resolved_by_precedence": false,
+      "sources": [
+        {
+          "quote": "层数：6 层",
+          "source": {
+            "file": "email.eml",
+            "paragraph": 3,
+            "location": "email body"
+          },
+          "status": "confirmed"
+        },
+        {
+          "quote": "Layers: 6",
+          "source": {
+            "file": "notes.txt",
+            "line": 4,
+            "location": "engineering notes"
+          },
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "item": "板厚",
+      "key": "board_thickness",
+      "value": "1.6 mm",
+      "status": "confirmed",
+      "conflict": false,
+      "resolved_by_precedence": false,
+      "sources": [
+        {
+          "quote": "板厚：1.6 mm",
+          "source": {
+            "file": "notes.txt",
+            "line": 4,
+            "location": "engineering notes"
+          },
+          "status": "confirmed"
+        },
+        {
+          "quote": "Board thickness: 63 mil",
+          "source": {
+            "file": "drawing.pdf",
+            "page": 1,
+            "location": "technical notes"
+          },
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "item": "铜厚",
+      "key": "copper",
+      "value": "1 oz",
+      "status": "confirmed",
+      "conflict": false,
+      "resolved_by_precedence": false,
+      "sources": [
+        {
+          "quote": "铜厚：35 µm",
+          "source": {
+            "file": "drawing.pdf",
+            "page": 1,
+            "location": "technical notes"
+          },
+          "status": "confirmed"
+        },
+        {
+          "quote": "Copper thickness: 1 oz",
+          "source": {
+            "file": "spec.pdf",
+            "page": 2,
+            "location": "title block"
+          },
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "item": "板材",
+      "key": "material",
+      "value": "FR4",
+      "status": "confirmed",
+      "conflict": false,
+      "resolved_by_precedence": false,
+      "sources": [
+        {
+          "quote": "板材：FR-4",
+          "source": {
+            "file": "spec.pdf",
+            "page": 2,
+            "location": "title block"
+          },
+          "status": "confirmed"
+        },
+        {
+          "quote": "Material: FR4",
+          "source": {
+            "file": "email.eml",
+            "paragraph": 3,
+            "location": "email body"
+          },
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "item": "表面处理",
+      "key": "surface_finish",
+      "value": "ENIG",
+      "status": "confirmed",
+      "conflict": false,
+      "resolved_by_precedence": false,
+      "sources": [
+        {
+          "quote": "表面处理：沉金",
+          "source": {
+            "file": "email.eml",
+            "paragraph": 3,
+            "location": "email body"
+          },
+          "status": "confirmed"
+        },
+        {
+          "quote": "Surface finish: ENIG",
+          "source": {
+            "file": "notes.txt",
+            "line": 4,
+            "location": "engineering notes"
+          },
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "item": "阻焊颜色",
+      "key": "solder_mask",
+      "value": "绿色",
+      "status": "confirmed",
+      "conflict": false,
+      "resolved_by_precedence": false,
+      "sources": [
+        {
+          "quote": "阻焊：绿油",
+          "source": {
+            "file": "notes.txt",
+            "line": 4,
+            "location": "engineering notes"
+          },
+          "status": "confirmed"
+        },
+        {
+          "quote": "Solder mask: green",
+          "source": {
+            "file": "drawing.pdf",
+            "page": 1,
+            "location": "technical notes"
+          },
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "item": "表面镀层",
+      "key": "surface_plating",
+      "value": "电镀硬金",
+      "status": "confirmed",
+      "conflict": false,
+      "resolved_by_precedence": false,
+      "sources": [
+        {
+          "quote": "表面镀层：电镀硬金",
+          "source": {
+            "file": "drawing.pdf",
+            "page": 1,
+            "location": "technical notes"
+          },
+          "status": "confirmed"
+        },
+        {
+          "quote": "Surface plating: hard gold",
+          "source": {
+            "file": "spec.pdf",
+            "page": 2,
+            "location": "title block"
+          },
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "item": "电测方式",
+      "key": "test",
+      "value": "飞针测试",
+      "status": "confirmed",
+      "conflict": false,
+      "resolved_by_precedence": false,
+      "sources": [
+        {
+          "quote": "电测：飞针",
+          "source": {
+            "file": "spec.pdf",
+            "page": 2,
+            "location": "title block"
+          },
+          "status": "confirmed"
+        },
+        {
+          "quote": "Electrical test: flying probe",
+          "source": {
+            "file": "email.eml",
+            "paragraph": 3,
+            "location": "email body"
+          },
+          "status": "confirmed"
+        }
+      ]
+    }
+  ],
+  "missing": [
+    "字符颜色",
+    "阻抗",
+    "公差",
+    "验收标准",
+    "特殊工艺",
+    "拼板方式",
+    "交期",
+    "外形尺寸",
+    "锡膏类型"
+  ],
+  "unresolved": [],
+  "summary": {
+    "total_requirements": 8,
+    "conflicts": 0,
+    "unresolved_conflicts": 0,
+    "needs_review": 0,
+    "missing_count": 9
+  }
+}

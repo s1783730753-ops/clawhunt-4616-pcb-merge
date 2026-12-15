@@ -1,0 +1,58 @@
+{
+  "order_id": "PCB-2026-019",
+  "requirements": {
+    "copper": {
+      "value": "1 oz",
+      "status": "confirmed",
+      "conflict": false
+    },
+    "material": {
+      "value": "FR4",
+      "status": "confirmed",
+      "conflict": false
+    },
+    "surface_finish": {
+      "value": "ENIG",
+      "status": "confirmed",
+      "conflict": false
+    },
+    "solder_mask": {
+      "value": "绿色",
+      "status": "confirmed",
+      "conflict": false
+    },
+    "silkscreen": {
+      "value": "白色",
+      "status": "confirmed",
+      "conflict": false
+    },
+    "impedance": {
+      "value": "50 Ω",
+      "status": "confirmed",
+      "conflict": false
+    },
+    "tolerance": {
+      "value": "±0.1 mm",
+      "status": "confirmed",
+      "conflict": false
+    },
+    "acceptance": {
+      "value": "IPC-A-600",
+      "status": "confirmed",
+      "conflict": false
+    }
+  },
+  "conflicts": [],
+  "resolved": [],
+  "missing": [
+    "layers",
+    "board_thickness",
+    "special_process",
+    "panelization",
+    "delivery",
+    "board_size",
+    "solder_paste",
+    "surface_plating",
+    "test"
+  ]
+}

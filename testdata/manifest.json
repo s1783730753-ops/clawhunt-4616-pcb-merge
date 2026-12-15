@@ -1,0 +1,7 @@
+{
+  "orders": 20,
+  "items": 17,
+  "conflict_orders": 10,
+  "precedence_orders": 3,
+  "review_orders": 3
+}

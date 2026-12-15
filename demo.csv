@@ -1,0 +1,18 @@
+﻿order_id,item,value,status,conflict,resolved_by_precedence,sources
+DEMO-001,层数,6 层,confirmed,false,false,"层数：6 层 [{""file"": ""drawing.pdf"", ""page"": 1}] | Layers: 6 [{""file"": ""spec.pdf"", ""page"": 2}]"
+DEMO-001,板厚,1.6 mm,confirmed,false,false,"Board thickness: 63 mil [{""file"": ""drawing.pdf"", ""page"": 1}]"
+DEMO-001,表面处理,,needs_review,true,false,"表面处理：沉金 [{""file"": ""drawing.pdf"", ""page"": 1}] | Surface finish: HASL [{""file"": ""email.eml"", ""paragraph"": 2}]"
+DEMO-001,铜厚,,missing,,,
+DEMO-001,板材,,missing,,,
+DEMO-001,阻焊颜色,,missing,,,
+DEMO-001,字符颜色,,missing,,,
+DEMO-001,阻抗,,missing,,,
+DEMO-001,公差,,missing,,,
+DEMO-001,验收标准,,missing,,,
+DEMO-001,特殊工艺,,missing,,,
+DEMO-001,拼板方式,,missing,,,
+DEMO-001,交期,,missing,,,
+DEMO-001,外形尺寸,,missing,,,
+DEMO-001,锡膏类型,,missing,,,
+DEMO-001,表面镀层,,missing,,,
+DEMO-001,电测方式,,missing,,,

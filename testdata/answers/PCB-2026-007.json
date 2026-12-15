@@ -1,0 +1,60 @@
+{
+  "order_id": "PCB-2026-007",
+  "requirements": {
+    "delivery": {
+      "value": "7 天",
+      "status": "confirmed",
+      "conflict": false
+    },
+    "board_size": {
+      "value": null,
+      "status": "needs_review",
+      "conflict": true
+    },
+    "solder_paste": {
+      "value": "SAC305",
+      "status": "confirmed",
+      "conflict": false
+    },
+    "surface_plating": {
+      "value": "电镀硬金",
+      "status": "confirmed",
+      "conflict": false
+    },
+    "test": {
+      "value": "飞针测试",
+      "status": "confirmed",
+      "conflict": false
+    },
+    "layers": {
+      "value": "6 层",
+      "status": "confirmed",
+      "conflict": false
+    },
+    "board_thickness": {
+      "value": "1.6 mm",
+      "status": "confirmed",
+      "conflict": false
+    },
+    "copper": {
+      "value": "1 oz",
+      "status": "confirmed",
+      "conflict": false
+    }
+  },
+  "conflicts": [
+    "board_size"
+  ],
+  "resolved": [],
+  "missing": [
+    "material",
+    "surface_finish",
+    "solder_mask",
+    "silkscreen",
+    "impedance",
+    "tolerance",
+    "acceptance",
+    "special_process",
+    "panelization"
+  ]
+}

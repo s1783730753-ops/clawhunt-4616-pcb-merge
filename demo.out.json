@@ -1,0 +1,125 @@
+{
+  "order_id": "DEMO-001",
+  "requirements": [
+    {
+      "item": "层数",
+      "key": "layers",
+      "value": "6 层",
+      "status": "confirmed",
+      "conflict": false,
+      "resolved_by_precedence": false,
+      "sources": [
+        {
+          "quote": "层数：6 层",
+          "source": {
+            "file": "drawing.pdf",
+            "page": 1
+          },
+          "status": "confirmed"
+        },
+        {
+          "quote": "Layers: 6",
+          "source": {
+            "file": "spec.pdf",
+            "page": 2
+          },
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "item": "板厚",
+      "key": "board_thickness",
+      "value": "1.6 mm",
+      "status": "confirmed",
+      "conflict": false,
+      "resolved_by_precedence": false,
+      "sources": [
+        {
+          "quote": "Board thickness: 63 mil",
+          "source": {
+            "file": "drawing.pdf",
+            "page": 1
+          },
+          "status": "confirmed"
+        }
+      ]
+    },
+    {
+      "item": "表面处理",
+      "key": "surface_finish",
+      "value": null,
+      "status": "needs_review",
+      "conflict": true,
+      "resolved_by_precedence": false,
+      "sources": [
+        {
+          "quote": "表面处理：沉金",
+          "source": {
+            "file": "drawing.pdf",
+            "page": 1
+          },
+          "status": "confirmed"
+        },
+        {
+          "quote": "Surface finish: HASL",
+          "source": {
+            "file": "email.eml",
+            "paragraph": 2
+          },
+          "status": "confirmed"
+        }
+      ],
+      "conflict_values": [
+        {
+          "value": "ENIG",
+          "sources": [
+            {
+              "quote": "表面处理：沉金",
+              "source": {
+                "file": "drawing.pdf",
+                "page": 1
+              }
+            }
+          ]
+        },
+        {
+          "value": "HASL",
+          "sources": [
+            {
+              "quote": "Surface finish: HASL",
+              "source": {
+                "file": "email.eml",
+                "paragraph": 2
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "missing": [
+    "铜厚",
+    "板材",
+    "阻焊颜色",
+    "字符颜色",
+    "阻抗",
+    "公差",
+    "验收标准",
+    "特殊工艺",
+    "拼板方式",
+    "交期",
+    "外形尺寸",
+    "锡膏类型",
+    "表面镀层",
+    "电测方式"
+  ],
+  "unresolved": [],
+  "summary": {
+    "total_requirements": 3,
+    "conflicts": 1,
+    "unresolved_conflicts": 1,
+    "needs_review": 1,
+    "missing_count": 14
+  }
+}

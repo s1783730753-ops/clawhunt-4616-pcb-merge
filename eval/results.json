@@ -1,0 +1,235 @@
+{
+  "metrics": {
+    "orders": 20,
+    "missed": 0,
+    "confirmed_wrong": 0,
+    "conflict_missed": 0,
+    "resolved_wrong": 0,
+    "missing_missed": 0,
+    "needs_review": 13,
+    "requirements": 160,
+    "review_ratio": 0.081
+  },
+  "detail": [
+    {
+      "order_id": "PCB-2026-001",
+      "missed": [],
+      "confirmed_wrong": [],
+      "conflict_missed": [],
+      "resolved_wrong": [],
+      "missing_missed": [],
+      "requirements": 8,
+      "needs_review": 1,
+      "review_ratio": 0.125
+    },
+    {
+      "order_id": "PCB-2026-002",
+      "missed": [],
+      "confirmed_wrong": [],
+      "conflict_missed": [],
+      "resolved_wrong": [],
+      "missing_missed": [],
+      "requirements": 8,
+      "needs_review": 1,
+      "review_ratio": 0.125
+    },
+    {
+      "order_id": "PCB-2026-003",
+      "missed": [],
+      "confirmed_wrong": [],
+      "conflict_missed": [],
+      "resolved_wrong": [],
+      "missing_missed": [],
+      "requirements": 8,
+      "needs_review": 1,
+      "review_ratio": 0.125
+    },
+    {
+      "order_id": "PCB-2026-004",
+      "missed": [],
+      "confirmed_wrong": [],
+      "conflict_missed": [],
+      "resolved_wrong": [],
+      "missing_missed": [],
+      "requirements": 8,
+      "needs_review": 1,
+      "review_ratio": 0.125
+    },
+    {
+      "order_id": "PCB-2026-005",
+      "missed": [],
+      "confirmed_wrong": [],
+      "conflict_missed": [],
+      "resolved_wrong": [],
+      "missing_missed": [],
+      "requirements": 8,
+      "needs_review": 1,
+      "review_ratio": 0.125
+    },
+    {
+      "order_id": "PCB-2026-006",
+      "missed": [],
+      "confirmed_wrong": [],
+      "conflict_missed": [],
+      "resolved_wrong": [],
+      "missing_missed": [],
+      "requirements": 8,
+      "needs_review": 1,
+      "review_ratio": 0.125
+    },
+    {
+      "order_id": "PCB-2026-007",
+      "missed": [],
+      "confirmed_wrong": [],
+      "conflict_missed": [],
+      "resolved_wrong": [],
+      "missing_missed": [],
+      "requirements": 8,
+      "needs_review": 1,
+      "review_ratio": 0.125
+    },
+    {
+      "order_id": "PCB-2026-008",
+      "missed": [],
+      "confirmed_wrong": [],
+      "conflict_missed": [],
+      "resolved_wrong": [],
+      "missing_missed": [],
+      "requirements": 8,
+      "needs_review": 1,
+      "review_ratio": 0.125
+    },
+    {
+      "order_id": "PCB-2026-009",
+      "missed": [],
+      "confirmed_wrong": [],
+      "conflict_missed": [],
+      "resolved_wrong": [],
+      "missing_missed": [],
+      "requirements": 8,
+      "needs_review": 1,
+      "review_ratio": 0.125
+    },
+    {
+      "order_id": "PCB-2026-010",
+      "missed": [],
+      "confirmed_wrong": [],
+      "conflict_missed": [],
+      "resolved_wrong": [],
+      "missing_missed": [],
+      "requirements": 8,
+      "needs_review": 1,
+      "review_ratio": 0.125
+    },
+    {
+      "order_id": "PCB-2026-011",
+      "missed": [],
+      "confirmed_wrong": [],
+      "conflict_missed": [],
+      "resolved_wrong": [],
+      "missing_missed": [],
+      "requirements": 8,
+      "needs_review": 0,
+      "review_ratio": 0.0
+    },
+    {
+      "order_id": "PCB-2026-012",
+      "missed": [],
+      "confirmed_wrong": [],
+      "conflict_missed": [],
+      "resolved_wrong": [],
+      "missing_missed": [],
+      "requirements": 8,
+      "needs_review": 0,
+      "review_ratio": 0.0
+    },
+    {
+      "order_id": "PCB-2026-013",
+      "missed": [],
+      "confirmed_wrong": [],
+      "conflict_missed": [],
+      "resolved_wrong": [],
+      "missing_missed": [],
+      "requirements": 8,
+      "needs_review": 0,
+      "review_ratio": 0.0
+    },
+    {
+      "order_id": "PCB-2026-014",
+      "missed": [],
+      "confirmed_wrong": [],
+      "conflict_missed": [],
+      "resolved_wrong": [],
+      "missing_missed": [],
+      "requirements": 8,
+      "needs_review": 1,
+      "review_ratio": 0.125
+    },
+    {
+      "order_id": "PCB-2026-015",
+      "missed": [],
+      "confirmed_wrong": [],
+      "conflict_missed": [],
+      "resolved_wrong": [],
+      "missing_missed": [],
+      "requirements": 8,
+      "needs_review": 1,
+      "review_ratio": 0.125
+    },
+    {
+      "order_id": "PCB-2026-016",
+      "missed": [],
+      "confirmed_wrong": [],
+      "conflict_missed": [],
+      "resolved_wrong": [],
+      "missing_missed": [],
+      "requirements": 8,
+      "needs_review": 1,
+      "review_ratio": 0.125
+    },
+    {
+      "order_id": "PCB-2026-017",
+      "missed": [],
+      "confirmed_wrong": [],
+      "conflict_missed": [],
+      "resolved_wrong": [],
+      "missing_missed": [],
+      "requirements": 8,
+      "needs_review": 0,
+      "review_ratio": 0.0
+    },
+    {
+      "order_id": "PCB-2026-018",
+      "missed": [],
+      "confirmed_wrong": [],
+      "conflict_missed": [],
+      "resolved_wrong": [],
+      "missing_missed": [],
+      "requirements": 8,
+      "needs_review": 0,
+      "review_ratio": 0.0
+    },
+    {
+      "order_id": "PCB-2026-019",
+      "missed": [],
+      "confirmed_wrong": [],
+      "conflict_missed": [],
+      "resolved_wrong": [],
+      "missing_missed": [],
+      "requirements": 8,
+      "needs_review": 0,
+      "review_ratio": 0.0
+    },
+    {
+      "order_id": "PCB-2026-020",
+      "missed": [],
+      "confirmed_wrong": [],
+      "conflict_missed": [],
+      "resolved_wrong": [],
+      "missing_missed": [],
+      "requirements": 8,
+      "needs_review": 0,
+      "review_ratio": 0.0
+    }
+  ]
+}

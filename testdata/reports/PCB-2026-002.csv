@@ -1,0 +1,18 @@
+﻿order_id,item,value,status,conflict,resolved_by_precedence,sources
+PCB-2026-002,铜厚,1 oz,confirmed,false,false,"铜厚：35 µm [{""file"": ""drawing.pdf"", ""page"": 1, ""location"": ""technical notes""}] | Copper thickness: 1 oz [{""file"": ""spec.pdf"", ""page"": 2, ""location"": ""title block""}]"
+PCB-2026-002,板材,FR4,confirmed,false,false,"板材：FR-4 [{""file"": ""spec.pdf"", ""page"": 2, ""location"": ""title block""}] | Material: FR4 [{""file"": ""email.eml"", ""paragraph"": 3, ""location"": ""email body""}]"
+PCB-2026-002,表面处理,ENIG,confirmed,false,false,"表面处理：沉金 [{""file"": ""email.eml"", ""paragraph"": 3, ""location"": ""email body""}] | Surface finish: ENIG [{""file"": ""notes.txt"", ""line"": 4, ""location"": ""engineering notes""}]"
+PCB-2026-002,阻焊颜色,绿色,confirmed,false,false,"阻焊：绿油 [{""file"": ""notes.txt"", ""line"": 4, ""location"": ""engineering notes""}] | Solder mask: green [{""file"": ""drawing.pdf"", ""page"": 1, ""location"": ""technical notes""}]"
+PCB-2026-002,字符颜色,,needs_review,true,false,"字符：白字 [{""file"": ""drawing.pdf"", ""page"": 1, ""location"": ""technical notes""}] | Silkscreen: white [{""file"": ""spec.pdf"", ""page"": 2, ""location"": ""title block""}] | 字符：黑字 [{""file"": ""email.eml"", ""paragraph"": 5, ""location"": ""customer mail""}]"
+PCB-2026-002,阻抗,50 Ω,confirmed,false,false,"阻抗：50Ω [{""file"": ""spec.pdf"", ""page"": 2, ""location"": ""title block""}] | Impedance: 50 ohm [{""file"": ""email.eml"", ""paragraph"": 3, ""location"": ""email body""}]"
+PCB-2026-002,公差,±0.1 mm,confirmed,false,false,"公差：±0.1 mm [{""file"": ""email.eml"", ""paragraph"": 3, ""location"": ""email body""}] | Tolerance: ±0.1mm [{""file"": ""notes.txt"", ""line"": 4, ""location"": ""engineering notes""}]"
+PCB-2026-002,验收标准,IPC-A-600,confirmed,false,false,"验收：IPC-A-600G [{""file"": ""notes.txt"", ""line"": 4, ""location"": ""engineering notes""}] | Acceptance: IPC-A-600 [{""file"": ""drawing.pdf"", ""page"": 1, ""location"": ""technical notes""}]"
+PCB-2026-002,层数,,missing,,,
+PCB-2026-002,板厚,,missing,,,
+PCB-2026-002,特殊工艺,,missing,,,
+PCB-2026-002,拼板方式,,missing,,,
+PCB-2026-002,交期,,missing,,,
+PCB-2026-002,外形尺寸,,missing,,,
+PCB-2026-002,锡膏类型,,missing,,,
+PCB-2026-002,表面镀层,,missing,,,
+PCB-2026-002,电测方式,,missing,,,

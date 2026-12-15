@@ -1,0 +1,18 @@
+﻿order_id,item,value,status,conflict,resolved_by_precedence,sources
+PCB-2026-020,表面处理,ENIG,confirmed,false,false,"表面处理：沉金 [{""file"": ""drawing.pdf"", ""page"": 1, ""location"": ""technical notes""}] | Surface finish: ENIG [{""file"": ""spec.pdf"", ""page"": 2, ""location"": ""title block""}]"
+PCB-2026-020,阻焊颜色,绿色,confirmed,false,false,"阻焊：绿油 [{""file"": ""spec.pdf"", ""page"": 2, ""location"": ""title block""}] | Solder mask: green [{""file"": ""email.eml"", ""paragraph"": 3, ""location"": ""email body""}]"
+PCB-2026-020,字符颜色,白色,confirmed,false,false,"字符：白字 [{""file"": ""email.eml"", ""paragraph"": 3, ""location"": ""email body""}] | Silkscreen: white [{""file"": ""notes.txt"", ""line"": 4, ""location"": ""engineering notes""}]"
+PCB-2026-020,阻抗,50 Ω,confirmed,false,false,"阻抗：50Ω [{""file"": ""notes.txt"", ""line"": 4, ""location"": ""engineering notes""}] | Impedance: 50 ohm [{""file"": ""drawing.pdf"", ""page"": 1, ""location"": ""technical notes""}]"
+PCB-2026-020,公差,±0.1 mm,confirmed,false,false,"公差：±0.1 mm [{""file"": ""drawing.pdf"", ""page"": 1, ""location"": ""technical notes""}] | Tolerance: ±0.1mm [{""file"": ""spec.pdf"", ""page"": 2, ""location"": ""title block""}]"
+PCB-2026-020,验收标准,IPC-A-600,confirmed,false,false,"验收：IPC-A-600G [{""file"": ""spec.pdf"", ""page"": 2, ""location"": ""title block""}] | Acceptance: IPC-A-600 [{""file"": ""email.eml"", ""paragraph"": 3, ""location"": ""email body""}]"
+PCB-2026-020,特殊工艺,盲孔,confirmed,false,false,"特殊工艺：盲孔 [{""file"": ""email.eml"", ""paragraph"": 3, ""location"": ""email body""}] | Special process: blind vias [{""file"": ""notes.txt"", ""line"": 4, ""location"": ""engineering notes""}]"
+PCB-2026-020,拼板方式,V-CUT,confirmed,false,false,"拼板：V-CUT [{""file"": ""notes.txt"", ""line"": 4, ""location"": ""engineering notes""}] | Panelization: V-CUT [{""file"": ""drawing.pdf"", ""page"": 1, ""location"": ""technical notes""}]"
+PCB-2026-020,层数,,missing,,,
+PCB-2026-020,板厚,,missing,,,
+PCB-2026-020,铜厚,,missing,,,
+PCB-2026-020,板材,,missing,,,
+PCB-2026-020,交期,,missing,,,
+PCB-2026-020,外形尺寸,,missing,,,
+PCB-2026-020,锡膏类型,,missing,,,
+PCB-2026-020,表面镀层,,missing,,,
+PCB-2026-020,电测方式,,missing,,,

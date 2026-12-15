@@ -1,0 +1,18 @@
+﻿order_id,item,value,status,conflict,resolved_by_precedence,sources
+PCB-2026-012,阻焊颜色,绿色,confirmed,false,false,"阻焊：绿油 [{""file"": ""drawing.pdf"", ""page"": 1, ""location"": ""technical notes""}] | Solder mask: green [{""file"": ""spec.pdf"", ""page"": 2, ""location"": ""title block""}]"
+PCB-2026-012,字符颜色,白色,confirmed,false,false,"字符：白字 [{""file"": ""spec.pdf"", ""page"": 2, ""location"": ""title block""}] | Silkscreen: white [{""file"": ""email.eml"", ""paragraph"": 3, ""location"": ""email body""}]"
+PCB-2026-012,阻抗,50 Ω,confirmed,false,false,"阻抗：50Ω [{""file"": ""email.eml"", ""paragraph"": 3, ""location"": ""email body""}] | Impedance: 50 ohm [{""file"": ""notes.txt"", ""line"": 4, ""location"": ""engineering notes""}]"
+PCB-2026-012,公差,±0.1 mm,confirmed,false,false,"公差：±0.1 mm [{""file"": ""notes.txt"", ""line"": 4, ""location"": ""engineering notes""}] | Tolerance: ±0.1mm [{""file"": ""drawing.pdf"", ""page"": 1, ""location"": ""technical notes""}]"
+PCB-2026-012,验收标准,IPC-6012,confirmed,true,true,"验收：IPC-A-600G [{""file"": ""drawing.pdf"", ""page"": 1, ""location"": ""technical notes""}] | Acceptance: IPC-A-600 [{""file"": ""spec.pdf"", ""page"": 2, ""location"": ""title block""}] | 以本邮件为准，验收：IPC-6012 [{""file"": ""email.eml"", ""paragraph"": 6, ""location"": ""customer mail""}]"
+PCB-2026-012,特殊工艺,盲孔,confirmed,false,false,"特殊工艺：盲孔 [{""file"": ""spec.pdf"", ""page"": 2, ""location"": ""title block""}] | Special process: blind vias [{""file"": ""email.eml"", ""paragraph"": 3, ""location"": ""email body""}]"
+PCB-2026-012,拼板方式,V-CUT,confirmed,false,false,"拼板：V-CUT [{""file"": ""email.eml"", ""paragraph"": 3, ""location"": ""email body""}] | Panelization: V-CUT [{""file"": ""notes.txt"", ""line"": 4, ""location"": ""engineering notes""}]"
+PCB-2026-012,交期,7 天,confirmed,false,false,"交期：7天 [{""file"": ""notes.txt"", ""line"": 4, ""location"": ""engineering notes""}] | Delivery: 7 days [{""file"": ""drawing.pdf"", ""page"": 1, ""location"": ""technical notes""}]"
+PCB-2026-012,层数,,missing,,,
+PCB-2026-012,板厚,,missing,,,
+PCB-2026-012,铜厚,,missing,,,
+PCB-2026-012,板材,,missing,,,
+PCB-2026-012,表面处理,,missing,,,
+PCB-2026-012,外形尺寸,,missing,,,
+PCB-2026-012,锡膏类型,,missing,,,
+PCB-2026-012,表面镀层,,missing,,,
+PCB-2026-012,电测方式,,missing,,,

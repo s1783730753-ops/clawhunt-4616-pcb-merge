@@ -1,0 +1,18 @@
+﻿order_id,item,value,status,conflict,resolved_by_precedence,sources
+PCB-2026-018,层数,6 层,confirmed,false,false,"层数：6 层 [{""file"": ""drawing.pdf"", ""page"": 1, ""location"": ""technical notes""}] | Layers: 6 [{""file"": ""spec.pdf"", ""page"": 2, ""location"": ""title block""}]"
+PCB-2026-018,板厚,1.6 mm,confirmed,false,false,"板厚：1.6 mm [{""file"": ""spec.pdf"", ""page"": 2, ""location"": ""title block""}] | Board thickness: 63 mil [{""file"": ""email.eml"", ""paragraph"": 3, ""location"": ""email body""}]"
+PCB-2026-018,铜厚,1 oz,confirmed,false,false,"铜厚：35 µm [{""file"": ""email.eml"", ""paragraph"": 3, ""location"": ""email body""}] | Copper thickness: 1 oz [{""file"": ""notes.txt"", ""line"": 4, ""location"": ""engineering notes""}]"
+PCB-2026-018,板材,FR4,confirmed,false,false,"板材：FR-4 [{""file"": ""notes.txt"", ""line"": 4, ""location"": ""engineering notes""}] | Material: FR4 [{""file"": ""drawing.pdf"", ""page"": 1, ""location"": ""technical notes""}]"
+PCB-2026-018,表面处理,ENIG,confirmed,false,false,"表面处理：沉金 [{""file"": ""drawing.pdf"", ""page"": 1, ""location"": ""technical notes""}] | Surface finish: ENIG [{""file"": ""spec.pdf"", ""page"": 2, ""location"": ""title block""}]"
+PCB-2026-018,阻焊颜色,绿色,confirmed,false,false,"阻焊：绿油 [{""file"": ""spec.pdf"", ""page"": 2, ""location"": ""title block""}] | Solder mask: green [{""file"": ""email.eml"", ""paragraph"": 3, ""location"": ""email body""}]"
+PCB-2026-018,字符颜色,白色,confirmed,false,false,"字符：白字 [{""file"": ""email.eml"", ""paragraph"": 3, ""location"": ""email body""}] | Silkscreen: white [{""file"": ""notes.txt"", ""line"": 4, ""location"": ""engineering notes""}]"
+PCB-2026-018,阻抗,50 Ω,confirmed,false,false,"阻抗：50Ω [{""file"": ""notes.txt"", ""line"": 4, ""location"": ""engineering notes""}] | Impedance: 50 ohm [{""file"": ""drawing.pdf"", ""page"": 1, ""location"": ""technical notes""}]"
+PCB-2026-018,公差,,missing,,,
+PCB-2026-018,验收标准,,missing,,,
+PCB-2026-018,特殊工艺,,missing,,,
+PCB-2026-018,拼板方式,,missing,,,
+PCB-2026-018,交期,,missing,,,
+PCB-2026-018,外形尺寸,,missing,,,
+PCB-2026-018,锡膏类型,,missing,,,
+PCB-2026-018,表面镀层,,missing,,,
+PCB-2026-018,电测方式,,missing,,,
