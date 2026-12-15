@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PCB 订单要求归并 + 冲突检查 · ClawHunt #4616</title>
+<style>
+  :root { --ink:#10233a; --copper:#b4894b; --paper:#f7f4ec; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink); font-family:"Noto Sans SC","Microsoft YaHei",sans-serif; line-height:1.7; }
+  .wrap { max-width:1080px; margin:0 auto; padding:44px 24px 56px; }
+  .eyebrow { font-size:12px; letter-spacing:.2em; color:var(--copper); text-transform:uppercase; }
+  h1 { font-family:"Noto Serif SC","SimSun",serif; font-size:36px; line-height:1.25; margin:12px 0 12px; font-weight:600; }
+  p { color:#42515e; }
+  .metrics { display:grid; grid-template-columns:repeat(auto-fit,minmax(130px,1fr)); gap:12px; margin:24px 0 28px; }
+  .metric { background:#fff; border:1px solid #ddd4c3; padding:14px 16px; }
+  .metric b { display:block; font-size:28px; line-height:1.2; }
+  .metric span { font-size:12px; color:#6c7a86; }
+  .links { display:flex; flex-wrap:wrap; gap:12px; margin:24px 0; }
+  .links a { display:inline-block; border:1px solid #c9bea8; padding:10px 14px; text-decoration:none; color:var(--ink); font-size:13px; border-radius:2px; }
+  .links a:hover { border-color:var(--copper); color:var(--copper); }
+  .note { background:rgba(180,137,75,.08); border-left:3px solid var(--copper); padding:16px 18px; color:#4c5b67; font-size:13px; margin-top:26px; }
+  code { background:#eee8dc; padding:2px 5px; border-radius:2px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="eyebrow">ClawHunt #4616 · PCB engineering data</div>
+  <h1>PCB 订单要求归并 + 冲突检查</h1>
+  <p>输入同一个订单从图纸、PDF、邮件、备注等多处提取出的条目；输出带出处、状态与冲突标记的「订单要求清单」，并提供 HTML 对照页、CSV 与 JSON。不读取原始 Altium/CAD/手写文件（那是第 1–3 张单）。</p>
+  <div class="metrics">
+    <div class="metric"><b>20</b><span>模拟订单</span></div>
+    <div class="metric"><b>160</b><span>要求项</span></div>
+    <div class="metric"><b>0</b><span>漏掉 / 确定却错</span></div>
+    <div class="metric"><b>0</b><span>预埋冲突漏检</span></div>
+    <div class="metric"><b>8.1%</b><span>需人工复核占比</span></div>
+  </div>
+  <div class="links">
+    <a href="README.md">README / 输入输出约定</a>
+    <a href="pcb_merge.py">pcb_merge.py</a>
+    <a href="eval/results.json">评测结果 JSON</a>
+    <a href="testdata/reports/PCB-2026-001.html">示例对照页 001</a>
+    <a href="testdata/reports/PCB-2026-011.html">示例对照页 011（邮件优先级）</a>
+    <a href="https://github.com/s1783730753-ops/clawhunt-4616-pcb-merge">GitHub 仓库</a>
+  </div>
+  <p>测试集包含 10 个未解决冲突订单、3 个邮件优先级解决订单、3 个带 needs_review 来源的订单；全部 20 个订单都有故意省略的常见要求项。评测指标来自 <code>python evaluate.py</code>；当前为 0 漏掉、0 确定却错、0 冲突漏检、未提及项全部命中、需复核占比 8.1%。</p>
+  <div class="note">这是任务 #4616 的可运行原型 / 工程样机，不是完整商业交付。真实客户 PCB 资料、原始 Altium/CAD/手写解析与 Excel 导出目前未实现；测试集全部为合成数据。所有输入输出均保留原文与出处，冲突不自动选择，交由人工复核。</div>
+</div>
+</body>
+</html>
